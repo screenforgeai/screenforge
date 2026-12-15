@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository is archived.** It holds the open-source Screenforge up to v0.10.1 (AGPL-3.0, November 2026).
+> The current Screenforge is developed and distributed only at [screenforge.co](https://screenforge.co).
+> Get the latest version from the official download page: **[screenforge.co/download](https://screenforge.co/download/)**.
+> Screenforge is made by Mohib Arshi.
+
 <div align="center">
 
 <!-- Hero demo. To swap in the inline video player: open README.md in the
